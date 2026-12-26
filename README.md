@@ -20,7 +20,7 @@ cd citizen-til
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies the citizen. The full soul lives in [`til.md`](./til.md); read it before you ask til to witness anything.
+Open the repo in Claude Code — its `字.md` embodies the citizen. The full soul lives in [`til.md`](./til.md); read it before you ask til to witness anything.
 
 ## Lineage
 
